@@ -1,0 +1,16 @@
+# Local work files
+.DS_Store
+
+# Environment stubs
+.env
+.env.local
+
+# Build outputs
+build/
+dist/
+
+# Package caches
+node_modules/
+*.py[cod]
+
+AGENTS.md
