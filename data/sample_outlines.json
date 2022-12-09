@@ -1,0 +1,16 @@
+[
+  {
+    "intent": "map",
+    "subject": "customer journeys",
+    "filter": "top decile",
+    "style": "bullet plan",
+    "note": "capture how the dogs learn from the best performing cohorts"
+  },
+  {
+    "intent": "summarize",
+    "subject": "experiment logs",
+    "filter": "rolling 30-day",
+    "style": "dashboard hook",
+    "note": "tuck this into weekly reviews"
+  }
+]
